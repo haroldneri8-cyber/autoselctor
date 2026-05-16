@@ -1,0 +1,2 @@
+# autoselctor
+for photographers
